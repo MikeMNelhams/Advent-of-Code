@@ -1,5 +1,3 @@
-from html.parser import tagfind_tolerant
-
 from handy_dandy_library.file_processing import read_lines
 
 
@@ -7,9 +5,6 @@ COLOURS = {"r": 0, "o": 1, "y": 2, "g": 3, "b": 4, "v": 5}
 
 
 def move_distance(current: str, target: str) -> int:
-    # roygbv
-    # 012345
-
     current_index = COLOURS[current]
     target_index = COLOURS[target]
 

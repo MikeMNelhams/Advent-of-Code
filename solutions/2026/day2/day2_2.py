@@ -1,9 +1,8 @@
 from handy_dandy_library.file_processing import read_lines
-from day2_1 import move_distance, COLOURS
+from day2_1 import move_distance
 
 from collections import Counter
 
-# roygbv
 WORST_MOVES = {"r": "rvbgyo", "o": "orvbgy", "y": "yorvbg",
                "g": "gyorvb", "b": "bgyorv", "v": "vbgyor"}
 
